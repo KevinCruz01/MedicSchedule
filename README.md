@@ -1,7 +1,3 @@
-Tienes toda la razón, cometí un error con el formato de los bloques de código al generarlo y eso causó que el texto se cortara y se saliera de su lugar.
-
-Aquí tienes el bloque corregido para que lo puedas copiar todo con un solo clic, sin que se rompa el formato:
-
 ```markdown
 # MedicSchedule - Sistema de Gestión Médica Integral
 
